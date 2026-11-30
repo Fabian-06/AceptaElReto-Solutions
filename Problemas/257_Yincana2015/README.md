@@ -12,7 +12,7 @@
 | **Memoria consumida** | `2400 KiB` |
 | **Lenguaje empleado** | `C++` |
 | **ID de Envío** | `1148643` |
-| **Fecha de resolución** | `29/11/2026` |
+| **Fecha de resolución** | `30/11/2026` |
 
 ---
 
