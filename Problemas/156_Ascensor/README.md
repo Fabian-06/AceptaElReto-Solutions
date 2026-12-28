@@ -8,10 +8,10 @@
 
 | Métrica | Valor |
 | :--- | :--- |
-| **Tiempo de CPU** | `0.308 segs.` |
-| **Memoria consumida** | `1816 KiB` |
+| **Tiempo de CPU** | `0.056 segs.` |
+| **Memoria consumida** | `1680 KiB` |
 | **Lenguaje empleado** | `C++` |
-| **ID de Envío** | `1156956` |
+| **ID de Envío** | `1156955` |
 | **Fecha de resolución** | `28/12/2026` |
 
 ---
