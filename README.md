@@ -25,7 +25,7 @@ Todas las soluciones, estadísticas de ejecución y enunciados son sincronizados
 | `203` | [Suma de árboles](./Problemas/203_Sumadearboles) | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square) | [Ver solución](./Problemas/203_Sumadearboles/solution.cpp) | `0.04 segs.` | `1684 KiB` |
 | `257` | [Yincana 2015](./Problemas/257_Yincana2015) | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square) | [Ver solución](./Problemas/257_Yincana2015/solution.cpp) | `0.052 segs.` | `1680 KiB` |
 | `361` | [Cifras y operadores](./Problemas/361_Cifrasyoperadores) | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square) | [Ver solución](./Problemas/361_Cifrasyoperadores/solution.cpp) | `0.176 segs.` | `2708 KiB` |
-| `396` | [Las partituras de la orquesta](./Problemas/396_Laspartiturasdelaorquesta) | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square) | [Ver solución](./Problemas/396_Laspartiturasdelaorquesta/solution.cpp) | `0.172 segs.` | `2708 KiB` |
+| `396` | [Las partituras de la orquesta](./Problemas/396_Laspartiturasdelaorquesta) | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square) | [Ver solución](./Problemas/396_Laspartiturasdelaorquesta/solution.cpp) | `1.056 segs.` | `3456 KiB` |
 | `596` | [Codificación límite](./Problemas/596_Codificacionlimite) | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square) | [Ver solución](./Problemas/596_Codificacionlimite/solution.cpp) | `0.032 segs.` | `1892 KiB` |
 | `620` | [Juegos en cintas](./Problemas/620_Juegosencintas) | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square) | [Ver solución](./Problemas/620_Juegosencintas/solution.cpp) | `0.212 segs.` | `1684 KiB` |
 
