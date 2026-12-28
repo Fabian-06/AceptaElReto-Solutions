@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
   <img src="https://img.shields.io/badge/C-555555?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/Total%20Resueltos-8-blueviolet?style=for-the-badge" alt="Total Resueltos" />
+  <img src="https://img.shields.io/badge/Total%20Resueltos-9-blueviolet?style=for-the-badge" alt="Total Resueltos" />
 </p>
 
 Repositorio personal con las soluciones aceptadas (**Accepted - AC**) en la plataforma de programación competitiva **[Acepta el Reto](https://aceptaelreto.com/)**.
@@ -14,7 +14,7 @@ Todas las soluciones, estadísticas de ejecución y enunciados son sincronizados
 
 ---
 
-## 🏆 Problemas Resueltos (8)
+## 🏆 Problemas Resueltos (9)
 
 | # | Problema | Lenguaje | Solución | Tiempo | Memoria |
 | :---: | :--- | :---: | :---: | :---: | :---: |
@@ -24,6 +24,7 @@ Todas las soluciones, estadísticas de ejecución y enunciados son sincronizados
 | `186` | [Y el ganador es...](./Problemas/186_Yelganadores) | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square) | [Ver solución](./Problemas/186_Yelganadores/solution.cpp) | `1.228 segs.` | `1948 KiB` |
 | `203` | [Suma de árboles](./Problemas/203_Sumadearboles) | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square) | [Ver solución](./Problemas/203_Sumadearboles/solution.cpp) | `0.04 segs.` | `1684 KiB` |
 | `257` | [Yincana 2015](./Problemas/257_Yincana2015) | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square) | [Ver solución](./Problemas/257_Yincana2015/solution.cpp) | `0.052 segs.` | `1680 KiB` |
+| `361` | [Cifras y operadores](./Problemas/361_Cifrasyoperadores) | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square) | [Ver solución](./Problemas/361_Cifrasyoperadores/solution.cpp) | `0.032 segs.` | `1820 KiB` |
 | `596` | [Codificación límite](./Problemas/596_Codificacionlimite) | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square) | [Ver solución](./Problemas/596_Codificacionlimite/solution.cpp) | `0.032 segs.` | `1892 KiB` |
 | `620` | [Juegos en cintas](./Problemas/620_Juegosencintas) | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square) | [Ver solución](./Problemas/620_Juegosencintas/solution.cpp) | `0.212 segs.` | `1684 KiB` |
 
